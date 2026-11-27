@@ -2,7 +2,7 @@
 title: AI 投資日報系統（AI Investment Daily Briefing）
 tags: [AI, 自動化, GitHub Actions, Claude API, LINE, 投資, 系統架構]
 created: 2026-05-14
-updated: 2026-05-14
+updated: 2026-11-23
 source: raw/ai-investment-wiki.html
 ---
 
@@ -78,6 +78,7 @@ LINE Messaging API 推播
 - [[RAG]] — Phase 3 向量記憶是 RAG 的完整落地
 - [[思考槓桿]] — 自動化過濾資訊，守護注意力資源
 - [[納瓦爾式學習]] — Code 槓桿：自動產出分析，邊際成本趨零
+- [[TLS憑證排查與內部CA]] — 另一個技術實作節點（基礎設施維運）
 
 ### 上層概念
 - [[Agentic_AI]] — 本系統是 Agentic AI 的最小落地實作
