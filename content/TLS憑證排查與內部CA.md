@@ -2,7 +2,7 @@
 title: TLS憑證排查與內部CA
 tags: [coding, 資安, TLS, 憑證, SAN, 內部CA, IIS, XCA, PowerShell, Mixed Content, 排查]
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-14
 source: raw/iis-internal-cert-notes.md
 ---
 
@@ -128,12 +128,14 @@ openssl s_client -connect temp.url:4343 -servername temp.url
 |------|------|
 | [[AI投資日報系統]] | 同屬 wiki 中的技術實作節點（自動化系統 vs 基礎設施維運） |
 | [[零的零次方]] | 同一種排查思維：表面矛盾（DNS 對、憑證卻錯）通常是某個前提沒檢查——憑證檢查發生在 HTTP 之前 |
+| [[vCenter6.0_STS簽名憑證更新]] | 同一套 PKI 觀念的另一面：內建 CA（VMCA）根憑證到期引發的連鎖失效與原地替換 |
 
 ## 關聯（Links）
 
 ### 相關節點
 - [[AI投資日報系統]] — 另一個技術實作節點
 - [[零的零次方]] — 「先檢查前提」的排查思維
+- [[vCenter6.0_STS簽名憑證更新]] — VMCA 根憑證到期後的 STS 簽名憑證修復
 
 ### 上層概念
 - 無（目前為 wiki 中第一個資安／基礎設施節點）

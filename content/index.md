@@ -1,6 +1,6 @@
 # Wiki 索引
 
-> 最後更新：2026-11-23（新增 真實魅力、零的零次方、TLS憑證排查與內部CA）
+> 最後更新：2026-12-14（新增 vCenter6.0_STS簽名憑證更新）
 
 ---
 
@@ -91,6 +91,7 @@
 | [[真實魅力]] | 人際關係, 魅力, 心理安全感, 傾聽, 親社會行為, Cool | 討人喜歡的五個日常特質（幫助/尊重/傾聽/安全感/不證明）；批判：Cool ≠ Nice，受文化影響 |
 | [[零的零次方]] | 數學, 0⁰, 未定型, 極限, 情境決定定義, 適用邊界 | 兩條指數法則各被推出適用範圍；組合數學定義為 1、微積分為未定型——適用邊界的數學原型 |
 | [[TLS憑證排查與內部CA]] | 資安, TLS, 憑證, SAN, 內部CA, IIS, Mixed Content | SAN 缺名稱的排查、無 AD 環境自建根 CA（PowerShell/XCA）、IIS 部署與 Mixed Content 處理 |
+| [[vCenter6.0_STS簽名憑證更新]] | 資安, 憑證, vCenter, VCSA, STS, VMCA, LDAP | VMCA 根憑證到期致 STS 失效；6.0 簽名憑證藏在 ComponentManager/Ldus 容器，用 ldapmodify 原地替換 |
 
 ---
 
@@ -142,3 +143,4 @@
 | `raw/cool person` | [[真實魅力]] | 2026-11-23 |
 | `raw/o power 0` | [[零的零次方]] | 2026-11-23 |
 | `raw/iis-internal-cert-notes.md` | [[TLS憑證排查與內部CA]] | 2026-11-23 |
+| `raw/vcenter-6-0-sts-signing-cert-renewal.md` | [[vCenter6.0_STS簽名憑證更新]] | 2026-12-14 |
