@@ -1,146 +1,70 @@
-# Wiki 索引
-
-> 最後更新：2026-12-14（新增 vCenter6.0_STS簽名憑證更新）
-
+---
+title: Welcome to Quartz 5
 ---
 
-## 主題聚合頁（topics/）
+Quartz is a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites. Thousands of students, developers, and teachers are [[showcase|already using Quartz]] to publish personal notes, websites, and [digital gardens](https://jzhao.xyz/posts/networked-thought) to the web.
 
-| 主題 | 涵蓋節點 | 摘要 |
-|------|---------|------|
-| [[致富哲學]] | 洛克菲勒致富哲學、納瓦爾式學習、被動投資策略 | 長期遊戲底層哲學：金錢是工具、技能複利、被動投資紀律 |
-| [[人際資本]] | 高價值人際互動SOP、高價值人際網絡、人際篩選機制、信任競爭模型、關係停損 | 完整人際投資週期：底層哲學→篩選→SOP→退出機制 |
-| [[AI工作流]] | LLM_Wiki、RAG、Agentic_AI、Knowledge_Graph、Embedding | LLM 知識管理架構與 AI 落地技術基礎設施 |
-| [[健康工程]] | 生化健康工程、享樂跑步機與幸福科學、神經系統訓練、飲食建議的適用邊界 | 身體是複利底層：生化修復 + 幸福科學五維財富 + 神經系統第二維度 |
+## 🪴 Get Started
 
----
+Quartz requires **at least [Node](https://nodejs.org/) v22.22** and `npm` v10.9.2 to function correctly. Ensure you have these installed on your machine before continuing. See the [[getting-started/index#Prerequisites|prerequisites]] for help installing them.
 
-## 實體節點（entities/）
+> [!tip] GitHub users
+> You can also use the **[GitHub template](https://github.com/jackyzha0/quartz/generate)** to create your repository in one click, then clone that instead. See [[installation#Option A Use the GitHub Template Recommended|Option A]] in the installation guide.
 
-| 節點 | 標籤 | 摘要 |
-|------|------|------|
-| [[Amway]] | Amway, 安麗, 直銷, 健康產品 | 全球最大直銷公司之一，正從直銷公司轉型為健康科技平台 |
-| [[Nutrilite]] | Nutrilite, 紐崔萊, 營養品 | Amway 核心品牌，全球最暢銷天然來源維生素品牌，集團收入主力 |
-| [[曾國藩]] | 曾國藩, 長期主義, 複利, 自我覺察, 護城河, 謙遜 | 結硬寨打呆仗：三策略——底層護城河、先處理內耗、謙敬驅動增長；慢的殺傷力 |
+```shell
+# 1. Clone the Quartz repository
+git clone https://github.com/jackyzha0/quartz.git
+cd quartz
 
----
+# 2. Install dependencies
+npm i
 
-## 報告摘要（summaries/）
+# 3. Initialize your site (choose a template, set your base URL, import content)
+#    This also installs the plugins your template uses
+npx quartz create
 
-| 節點 | 標籤 | 摘要 |
-|------|------|------|
-| [[Amway_2025_Impact_Report]] | Amway, 直銷, 健康科技, ESG | Amway 2025 年報深度解讀：健康科技平台轉型、去直銷化趨勢與亞洲策略 |
-| [[Dish_Drops_配方分析]] | Amway, Dish Drops, 洗碗精, 界面活性劑, 植物成分, 皮膚科學 | 植物護手（紫蘇+蘆薈）vs Polymer 技術的選擇邏輯；含誠實定位邊界評估 |
+# 4. Preview your site locally
+npx quartz build --serve
+```
 
----
+Your site is now running at `http://localhost:8080`. From here:
 
-## 知識節點（wiki/）
+- **[[authoring-content|Write content]]** in the `content/` folder
+- **[[installation|Push to GitHub]]** with `npx quartz sync`
+- **[[hosting|Deploy]]** to GitHub Pages, Cloudflare, Netlify, or Vercel
 
-| 節點 | 標籤 | 摘要 |
-|------|------|------|
-| [[LLM_Wiki_vs_RAG]] | LLM, RAG, 知識管理 | 比較 LLM Wiki 與 RAG 兩種知識管理方案的差異、優缺點與互補方式 |
-| [[RAG]] | RAG, 檢索, 向量資料庫 | 結合檢索系統與生成模型的架構，適合處理大量即時資料 |
-| [[LLM_Wiki]] | LLM, 知識圖, Markdown | 以 LLM 將文件轉為結構化知識庫，透過雙向連結建立知識圖 |
-| [[Vector_Database]] | 向量資料庫, Embedding, RAG | 儲存向量化文字表示的資料庫，是 RAG 架構的核心元件 |
-| [[Knowledge_Graph]] | 知識圖, 節點, 連結 | 以節點與邊構成的圖狀知識結構，強調概念間的關聯性 |
-| [[Embedding]] | 向量, NLP, 語意 | 將文字轉換為稠密向量表示的技術，捕捉語意相似性 |
-| [[直銷模式轉型]] | 直銷, MLM, 去直銷化, 個人品牌 | 傳統直銷從人海招募轉向品牌力、內容行銷、社群經濟的趨勢分析 |
-| [[高價值人際互動SOP]] | SOP, 人際關係, 直銷, 個人品牌 | 六階段人際經營系統：建立→篩選→升溫→轉化→維繫→停損 |
-| [[人際篩選機制]] | 篩選, 時間管理, 高價值, 對等性 | 將人際關係分為高價值/普通/消耗型三類，決定資源分配策略 |
-| [[關係停損]] | 停損, 邊界, 自我保護 | 辨識並退出消耗型人際關係的系統化執行方法 |
-| [[高價值人際網絡]] | 人際網絡, 吸引力, 稀缺感, 雙向流動 | 高價值人際關係的定義、三大特徵與吸引力底層邏輯 |
-| [[若即若離關係]] | 界線, 魅力, 情感管理, 吸引力 | 有溫度但有界線的關係經營：剛好的距離、溫度與頻率 |
-| [[品牌時代]] | 品牌, 商業策略, Paul Graham, 競爭 | 技術商品化後競爭轉向品牌認知的產業演變框架（Paul Graham） |
-| [[商品化]] | 商品化, 競爭, 技術成熟, 市場 | 產品功能趨同、差異消失的過程，是品牌時代的觸發條件 |
-| [[信任競爭模型]] | 信任, 品牌, 決策, 心理學 | 品牌時代的核心機制：信任五構成（能力/一致性/動機/社會證明/身份）與乘積公式 |
-| [[AI生產力循環]] | AI, 半導體, 供應鏈, 台積電, Agentic AI | 2025–2026 年 AI 超級循環框架：Agentic AI 落地→算力需求→供應鏈結構升級→台積電 N3 追加 |
-| [[Agentic_AI]] | AI, Agent, Claude, 推論算力, 企業部署 | Agentic AI 大規模落地趨勢：Claude +340% 滲透率、推論超越訓練、帶動半導體第二波 |
-| [[AI半導體供應鏈]] | 半導體, CoWoS, HBM, 台積電, 地緣風險 | AI 驅動的供應鏈結構升級：HBM3e +55%、CoWoS 90% 集中、N3 首次追加產能 |
-| [[納瓦爾式學習]] | Naval, 學習, Specific Knowledge, 槓桿, 輸出系統 | 以認知為槓桿、內容為資本的行動模型：Specific Knowledge + Code & Media 複利系統 |
-| [[情境智慧]] | 情境智慧, 判斷力, 決策, 成長策略, 溝通, 瓦基 | 瓦基《情境智慧》：以「視情況而定」為核心的判斷力框架，含伸展區、橋上溝通術等五個思維 |
-| [[摩天大樓策略]] | 職場, 技能疊加, AI時代, 不可替代性, 垂直競爭 | 垂直疊加技能對抗 AI 取代：深度 > 廣度，每項技能以前一項為地基 |
-| [[人際關係思維槓桿]] | 人際關係, 自我修煉, 傾聽, 邊界, 吸引力, 映照理論 | 把自己活好人際自然會好：映照理論、三層次傾聽、責任篩選、吸引貴人七特質 |
-| [[思考槓桿]] | 思考力, 判斷力, AI時代, 工程師思維, 投資思維, 獨立思考 | AI 時代護城河是判斷力而非知識量：非二元思考、問題定義能力、每日思考框架 |
-| [[AI投資日報系統]] | AI, 自動化, GitHub Actions, Claude API, LINE, 投資 | 全自動投資資訊系統：GitHub Actions + Claude Haiku 分析 + LINE 推播，月費 $0.03 |
-| [[保持上風]] | Paul Graham, 選擇空間, 好奇心, 學習, 過早優化 | Stay Upwind：優先擴大未來選項；窄而深好奇心 > 自律；智識上的成年是一個決定 |
-| [[被動投資策略]] | 投資, 指數ETF, 行為金融, 複利, 過度自信 | 把手腳綁起來：高股息幻覺、擇時差距僅1%、Time in market > Timing |
-| [[洛克菲勒致富哲學]] | 洛克菲勒, 財富哲學, 長期主義, 紀律, 價值創造 | 金錢是工具：運氣可被設計、財務自由根植於預防性紀律而非金額 |
-| [[生化健康工程]] | 健康, 生化, 果糖, ApoB, 肌肉, 長壽 | 50歲後的自我工程：果糖→脂肪肝、肌肉降糖、ApoB>LDL-C、腦膽固醇自給 |
-| [[投資判斷力框架]] | 投資, 判斷力, 資訊篩選, 體感, 長期視角, 股癌 | 股癌框架：體感驗證、降落視界、週期免疫力；資訊篩選 vs 判斷力維護兩層系統 |
-| [[享樂跑步機與幸福科學]] | 幸福, 享樂適應, 金錢, 財富階梯, 心理學, 行為經濟學 | 幸福的對數關係、三源頭（遺傳50%+環境10%+有意圖40%）、五維財富乘積模型 |
-| [[人生模板批判]] | 人生模板, 批判思考, 觀點vs建議, 認識論, 隱性前提 | 反模板論述的自我矛盾：解方即新模板；觀點（工具）vs 建議（結論）的認識論區分 |
-| [[Idearium]] | 知識管理, 認知卸載, 想法管理, 生產力 | 想法暫存容器：Cognitive Offloading 機制，承認想法有價值而不對它負責 |
-| [[飲食建議的適用邊界]] | 健康, 實證醫學, 攝護腺, 隱性前提, 機會成本 | 患者症狀管理建議被推廣成健康人預防守則的適用情境錯位；以槓桿排序真正的風險因子 |
-| [[神經系統訓練]] | 健康, 神經系統, 抗老化, 本體感覺, 平衡 | 抗老化第二維度：單腳站立閉眼版 ROI 最高，補充肌肉/心血管之外的神經退化防護 |
-| [[陪伴青少年框架]] | 親子, 青少年, 神經科學, 薩提爾, 同理心, 關係存摺 | 神經科學 + 薩提爾冰山 + 同理心三部曲 SOP：先存款，煞車重新上線，說理才有效 |
-| [[延遲享受的條件論]] | 心理學, 延遲享受, 自制力, 批判思考, 沉沒成本, 直銷 | 棉花糖實驗三個反轉：等待的理性前提是未來回報可信；否則叫沉沒成本謬誤 |
-| [[無常]] | 哲學, 無常, 神經科學, 相對論, 時間, 佛學 | 物理學 + 神經科學 + 哲學三視角：「現在」是大腦組裝的，不是宇宙給的 |
-| [[蛋白質與肌肉老化]] | 健康, 蛋白質, 肌少症, 老化, 阻力訓練, 亮氨酸 | 官方 0.8g/kg 是底線非目標；1.2–1.6g/kg + 分散三餐 + 阻力訓練才是黃金組合 |
-| [[社交連結框架]] | 人際關係, 弱連結, 社交策略, 獨處, 批判思考, Granovetter | 弱連結是信息橋而非萬能鑰匙；社交篩選有舒適化陷阱；哲學與事業策略需分層管理 |
-| [[微退休]] | 職涯, 微退休, 人生設計, 倖存者偏誤, 財務緩衝, 中年 | 職涯中段的主動空檔策略；財務緩衝是關鍵前提；在職重構是風險更低的替代路徑 |
-| [[抗適應行動]] | 享樂適應, 複利, 行動設計, 長期主義, 抗適應 | 六個月測試：六個月後回報更多還是更少？選擇邊界持續擴張的行動對抗享樂跑步機 |
-| [[個體化問題]] | 榮格, 個體化, 自我認識, 心理學, 人生設計, 真實性 | 成為真正的自己 vs 扮演期待的角色；五個判斷指標；最終目標是完整而非成功 |
-| [[AI時代的寫作]] | 寫作, AI, 知識管理, 自我理解, 第二大腦, 輸出系統 | 寫作是生成知識而非輸出知識；AI 無法替代形成觀點、建立價值觀、發現自己 |
-| [[媒體操控框架]] | 媒體識讀, 批判思考, 情緒動員, 政治敘事, 民粹主義 | 五叢集分析 + 三問 SOP：更確定是警訊；追問製作者利益；找出結論需你不追問什麼 |
-| [[工藝資本]] | 工藝, 知識資本, AI時代, 身體化知識, 稀缺技能, 職人 | Chanakya/Dior 案例：工藝是存在於手的知識資本；AI 時代身體化技藝越來越稀缺 |
-| [[胰島素阻抗]] | 健康, 胰島素阻抗, 代謝健康, HOMA-IR, TOFI, 阿茲海默, 飛輪 | 自我加速的代謝飛輪：高胰島素→阻抗→代償→更高胰島素；TOFI、第三型糖尿病 |
-| [[路徑能見度控制]] | 權力, 路徑能見度, 結構批判, 默認效應, 認知慣性, 能動性 | 權力的真實機制：控制哪條路清晰可見；結果可見製造慾望，路徑模糊維持稀缺 |
-| [[利他積善觀]] | 人生哲學, 利他, 積善, 忠誠, 真誠, 財富觀, 傳承 | 成功無公式、金錢不可傳；真正的強者幫助他人成功；福慧才是可積累的跨代資產 |
-| [[保健品查證框架]] | 健康, 保健品, 實證醫學, 查證, 信任, 直銷, Nutrilite, 批判思考 | 證據金字塔 + 7步驟查證SOP + 誠實定位策略；不誇大是最強的信任建立方式 |
-| [[語言重構的適用邊界]] | 認知框架, 語言重構, CBT, 批判思考, 情緒管理, 適用邊界, 停損 | 重構對情緒有效、對結構性問題無效；三個判準 + 核心測試：重構後行動是否真的不同 |
-| [[真實魅力]] | 人際關係, 魅力, 心理安全感, 傾聽, 親社會行為, Cool | 討人喜歡的五個日常特質（幫助/尊重/傾聽/安全感/不證明）；批判：Cool ≠ Nice，受文化影響 |
-| [[零的零次方]] | 數學, 0⁰, 未定型, 極限, 情境決定定義, 適用邊界 | 兩條指數法則各被推出適用範圍；組合數學定義為 1、微積分為未定型——適用邊界的數學原型 |
-| [[TLS憑證排查與內部CA]] | 資安, TLS, 憑證, SAN, 內部CA, IIS, Mixed Content | SAN 缺名稱的排查、無 AD 環境自建根 CA（PowerShell/XCA）、IIS 部署與 Mixed Content 處理 |
-| [[vCenter6.0_STS簽名憑證更新]] | 資安, 憑證, vCenter, VCSA, STS, VMCA, LDAP | VMCA 根憑證到期致 STS 失效；6.0 簽名憑證藏在 ComponentManager/Ldus 容器，用 ldapmodify 原地替換 |
+> [!tip] Notes on GitHub
+> If your notes are already in a GitHub repository, the [[github-action|Quartz GitHub Action]] publishes them to GitHub Pages without cloning Quartz.
 
----
+For the full walkthrough, see the [[getting-started/index|Getting Started]] guide.
 
-## 來源文件
+### Returning User?
 
-| 原始檔 | 對應節點 | 處理日期 |
-|--------|----------|----------|
-| `raw/llm_wiki_vs_rag.txt` | [[LLM_Wiki_vs_RAG]] | 2026-04-07 |
-| `raw/📊 Amway 2025 Global Impact Report 重點整理.md` | [[Amway_2025_Impact_Report]] | 2026-04-07 |
-| `raw/高價值人際互動SOP.html` | [[高價值人際互動SOP]] | 2026-04-07 |
-| `raw/人際網絡的定義.txt` | [[高價值人際網絡]]、[[若即若離關係]] | 2026-04-07 |
-| `raw/brand.txt` | [[品牌時代]]、[[商品化]] | 2026-04-07 |
-| `raw/trust_brand.txt` | [[信任競爭模型]] | 2026-04-07 |
-| `raw/ai-productivity-cycle-report.html` | [[AI生產力循環]]、[[Agentic_AI]]、[[AI半導體供應鏈]] | 2026-04-22 |
-| `raw/納瓦爾式學習.docx` | [[納瓦爾式學習]] | 2026-04-22 |
-| `raw/情境智慧.txt` | [[情境智慧]]、[[摩天大樓策略]] | 2026-05-07 |
-| `raw/人際關係思維槓桿.txt` | [[人際關係思維槓桿]] | 2026-05-08 |
-| `raw/26 rules with ai thinking.txt` | [[思考槓桿]] | 2026-05-12 |
-| `raw/ai-investment-wiki.html` | [[AI投資日報系統]] | 2026-05-14 |
-| `raw/曾國藩.txt` | [[曾國藩]] | 2026-05-25 |
-| `raw/paul_graham_what_youll_wish_youd_known_wiki_zh.html` | [[保持上風]] | 2026-05-25 |
-| `raw/「普通人致富」的逆向思維.txt` | [[被動投資策略]] | 2026-05-25 |
-| `raw/洛克菲勒的致富哲學：不只會賺錢的億萬富豪.txt` | [[洛克菲勒致富哲學]] | 2026-05-25 |
-| `raw/從生化底層邏輯，修復糖、膽固醇與腎功能的健康 Bug.txt` | [[生化健康工程]] | 2026-05-25 |
-| `raw/Rachel200.txt` | [[思考槓桿]]（引言補充） | 2026-05-25 |
-| `raw/股癌資訊判斷標準.txt` | [[投資判斷力框架]] | 2026-05-25 |
-| `raw/破解幸福迷思：揭開「享樂跑步機」與「金錢快樂」的科學密碼.txt` | [[享樂跑步機與幸福科學]] | 2026-05-25 |
-| `raw/人生模板.html` | [[人生模板批判]] | 2026-05-26 |
-| `raw/Idearium — 想法的暫存容器.txt` | [[Idearium]] | 2026-05-29 |
-| `raw/咖啡與辛辣物真的傷膀胱、攝護腺嗎？` | [[飲食建議的適用邊界]] | 2026-05-29 |
-| `raw/神經系統訓練作為抗老化的第二維度.txt` | [[神經系統訓練]] | 2026-05-29 |
-| `raw/parenting-framework.html` | [[陪伴青少年框架]] | 2026-06-01 |
-| `raw/棉花糖實驗與延遲享受——重新校正.txt` | [[延遲享受的條件論]] | 2026-06-01 |
-| `raw/無常.txt` | [[無常]] | 2026-06-01 |
-| `raw/protein_senior_knowledge.html` | [[蛋白質與肌肉老化]] | 2026-06-02 |
-| `raw/social-connection-knowledge-base.html` | [[社交連結框架]] | 2026-06-02 |
-| `raw/微退休_知識庫.md` | [[微退休]] | 2026-06-02 |
-| `raw/跳脫享樂跑步機：從有累積的行動開始.txt` | [[抗適應行動]] | 2026-06-03 |
-| `raw/榮格的人生提問.txt` | [[個體化問題]] | 2026-06-03 |
-| `raw/為什麼 AI 時代更需要寫作.txt` | [[AI時代的寫作]] | 2026-06-03 |
-| `raw/media-manipulation-knowledge-brief.md` | [[媒體操控框架]] | 2026-06-03 |
-| `raw/頂奢品牌背後的印度刺繡家族.txt` | [[工藝資本]] | 2026-06-04 |
-| `raw/胰島素阻抗-wiki.md` | [[胰島素阻抗]] | 2026-06-04 |
-| `raw/權力透過路徑能見度運作.md` | [[路徑能見度控制]] | 2026-06-16 |
-| `raw/書摘重點整理.md` | [[利他積善觀]] | 2026-06-22 |
-| `raw/DoubleX_健康管理課完整資料庫.md` | [[保健品查證框架]] | 2026-06-29 |
-| `raw/語言重構的適用邊界.md` | [[語言重構的適用邊界]] | 2026-07-01 |
-| `raw/dish drops` | [[Dish_Drops_配方分析]] | 2026-07-29 |
-| `raw/cool person` | [[真實魅力]] | 2026-11-23 |
-| `raw/o power 0` | [[零的零次方]] | 2026-11-23 |
-| `raw/iis-internal-cert-notes.md` | [[TLS憑證排查與內部CA]] | 2026-11-23 |
-| `raw/vcenter-6-0-sts-signing-cert-renewal.md` | [[vCenter6.0_STS簽名憑證更新]] | 2026-12-14 |
+Already have a Quartz repository and cloning it on a new machine?
+
+```shell
+git clone https://github.com/<your-username>/<your-repo>.git
+cd <your-repo>
+npm ci
+npx quartz plugin install
+npx quartz build --serve
+```
+
+> [!tip]
+> If you hit build errors on a fresh clone, try `npx quartz plugin install --latest` to refresh plugins to their latest versions. See [[troubleshooting#Plugins fail to build on a fresh clone]] for details.
+
+## 🔧 Features
+
+- [[Obsidian compatibility]], [[full-text search]], [[graph view]], [[wikilinks|wikilinks, transclusions]], [[plugins/Backlinks]], [[features/Latex|Latex]], [[syntax highlighting]], [[popover previews]], [[Docker Support]], [[i18n|internationalization]], [[features/comments|comments]] and [many more](./features/) right out of the box
+- Hot-reload on configuration edits and incremental rebuilds for content edits
+- Simple JSX layouts and [[creating components|page components]]
+- [[SPA Routing|Ridiculously fast page loads]] and tiny bundle sizes
+- Fully-customizable parsing, filtering, and page generation through [[making plugins|plugins]]
+
+For a comprehensive list of features, visit the [features page](./features/). You can read more about the _why_ behind these features on the [[philosophy]] page and a technical overview on the [[architecture]] page.
+
+### 🚧 Troubleshooting + Updating
+
+Having trouble with Quartz? Try searching for your issue using the search feature or check the [[troubleshooting]] page. If you haven't already, [[upgrading|upgrade]] to the newest version of Quartz to see if this fixes your issue.
+
+If you're still having trouble, feel free to [submit an issue](https://github.com/jackyzha0/quartz/issues) if you feel you found a bug (include the output of `npx quartz info`) or ask for help in our [Discord Community](https://discord.gg/cRFFHYye7t). You can also browse the [[community]] page for third-party plugins and resources.
