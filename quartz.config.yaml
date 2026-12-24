@@ -1,6 +1,10 @@
 # 網站自訂設定：沿用 quartz.config.default.yaml，只覆寫下列項目。
 extends: default
 
+configuration:
+  # GitHub Pages 網址（不含 https://）。左側選單的連結靠這裡的 /quartz 組成，不可省略。
+  baseUrl: shannonchang.github.io/quartz
+
 plugins:
   # 左側選單，行為與 v4 的 Component.Explorer() 相同
   - source: "@quartz-community/explorer"
