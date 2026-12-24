@@ -1,0 +1,20 @@
+# 網站自訂設定：沿用 quartz.config.default.yaml，只覆寫下列項目。
+extends: default
+
+plugins:
+  # 左側選單，行為與 v4 的 Component.Explorer() 相同
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      folderDefaultState: collapsed # 資料夾預設收合（open = 展開）
+      folderClickBehavior: link # 點資料夾開啟資料夾頁（collapse = 只展開/收合）
+      useSavedState: true # 記住展開狀態
+    layout:
+      position: left
+      priority: 50
+
+layout:
+  groups:
+    # 搜尋、深色模式、閱讀模式這一列；v4 的間距是 1rem
+    toolbar:
+      gap: 1rem
